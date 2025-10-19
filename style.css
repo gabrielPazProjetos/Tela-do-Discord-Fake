@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f6f6f6;
+  color: #23272a;
+}
+
+.navbar {
+  background-image: linear-gradient(to right, #89f7fe, #66a6ff); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #a259ff; /* Roxo sólido para "Discopia" */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hero - Parte de cima com degradê roxo para rosa arroxeado */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background-image: linear-gradient(to bottom, #2f1a47, #a259ff); /* roxo escuro → rosa arroxeado */
+  color: white;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 15px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.primary {
+  background-color: white;
+  color: #404eed;
+}
+
+.secondary {
+  background-color: #23272a;
+  color: white;
+}
+
+/* Blocos alternados - Parte de baixo com degradê azul claro para azul médio */
+.feature {
+  padding: 80px 20px;
+  background-image: linear-gradient(to bottom, #d0e7ff, #a3c9f7); /* azul claro → azul médio */
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.content.left {
+  flex-direction: row;
+}
+
+.content.right {
+  flex-direction: row-reverse;
+}
+
+.text {
+  flex: 1;
+}
+
+.text h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.text p {
+  font-size: 16px;
+  color: #4f545c;
+}
+
+.image {
+  flex: 1;
+  height: 300px;
+  background-color: #7289da;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  font-size: 18px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .image {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
